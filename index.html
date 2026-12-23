@@ -363,6 +363,9 @@ html[dir=rtl] .reach bdi{text-align:right}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media (max-width:380px){.top .me{font-size:.9375rem}.top button,.top .contact{padding:0 10px}}
+/* The email stays on one line */
+@media (max-width:430px),(min-width:981px) and (max-width:1200px){.reach a[href^=mailto]{font-size:.9375rem;letter-spacing:-.01em}}
+@media (max-width:380px){.reach a[href^=mailto]{font-size:.875rem}}
 </style>
 </head>
 <body>
@@ -700,7 +703,7 @@ const FILMS = [
 const CONTACT = [
   { label:["Message me on WhatsApp, or call","راسلني على واتساب أو اتصل"], text:"+964 776 222 9293", link:"https://wa.me/9647762229293" },
   { label:["Telegram","تيليجرام"], text:"@spacecowboyn1", link:"https://t.me/spacecowboyn1" },
-  { label:["Email","البريد الإلكتروني"], text:"hasan.mkx06@gmail.com", link:"mailto:hasan.mkx06@gmail.com" }
+  { label:["Email","البريد الإلكتروني"], text:"mechanix.hassan@gmail.com", link:"mailto:mechanix.hassan@gmail.com" }
 ];
 
 const $ = (s,r=document)=>r.querySelector(s), $$ = (s,r=document)=>[...r.querySelectorAll(s)];
