@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Hassan Basim portfolio</title>
+<meta name="claude:search" content="Marketing portfolio of Hassan Saddam Basim, Baghdad, in English and Arabic. Short product films (ROUND LAB Dokdo, Fayya, Néva, Jarra, Nudhar), the Trident Co. social media launch with first-week results, the Technical Center brand identity, campaign plans and research, and work experience.">
+<meta name="description" content="Video ads, social media and brand identity in Arabic and English. Baghdad, open to remote work.">
+<meta property="og:title" content="Hassan Saddam Basim: video ads and social media">
+<meta property="og:description" content="Video ads, social media and brand identity in Arabic and English. Baghdad, open to remote work.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hassansaddam-portfolio.github.io/">
+<meta property="og:image" content="https://hassansaddam-portfolio.github.io/i/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Big+Shoulders+Display:wght@800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;700&family=Lalezar&display=swap">
+<style>
+/* A Baghdad wall: chalky plaster above, a band of petrol oil paint below, one red warning. */
+:root{
+  color-scheme:light;
+  --plaster:#ECEAE4; --petrol:#0E5A5A; --petrol-deep:#0A4444; --red:#D3221B; --ink:#17211F; --paper:#FBFAF6;
+  --head:"Big Shoulders Display","Lalezar","Arial Narrow",sans-serif;
+  --body:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif;
+  --lead:.94; --pad:clamp(20px,5vw,72px);
+  --tear:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='40' viewBox='0 0 900 40' preserveAspectRatio='none'%3E%3Cpath d='M0 27L24 24L37 23L70 13L86 24L106 28L122 26L135 19L161 19L186 15L203 30L220 14L233 17L251 18L274 22L308 19L326 19L351 17L375 22L392 18L415 17L447 21L462 22L484 25L502 27L520 15L533 21L558 19L584 23L615 18L629 18L661 15L681 25L710 25L731 21L762 21L784 17L799 19L828 28L845 21L900 27V40H0z'/%3E%3C/svg%3E");
+  /* Hand-torn edges for sheets of any size: big sheet, its coloured face, small slip */
+  --torn-sheet:polygon(3.2px 3.9px,7.3% 3.3px,11.8% 4.1px,16.6% 3.6px,24.0% 5.6px,28.1% 2.1px,33.9% 5.7px,41.8% 0.3px,48.6% 6.8px,53.4% 4.3px,57.7% 0.1px,64.8% 0.4px,69.6% 1.7px,74.9% 3.2px,82.2% 5.9px,88.3% 4.5px,94.1% 4.6px,calc(100% - 3.2px) 1.9px,calc(100% - 7.0px) 6.7%,calc(100% - 5.9px) 11.1%,calc(100% - 2.2px) 15.0%,calc(100% - 2.0px) 19.8%,calc(100% - 5.4px) 26.0%,calc(100% - 5.9px) 31.2%,calc(100% - 6.7px) 37.9%,calc(100% - 0.0px) 41.2%,calc(100% - 6.4px) 47.3%,calc(100% - 6.9px) 52.3%,calc(100% - 0.5px) 58.3%,calc(100% - 5.4px) 62.5%,calc(100% - 0.6px) 67.9%,calc(100% - 6.7px) 74.4%,calc(100% - 0.8px) 78.2%,calc(100% - 0.7px) 82.9%,calc(100% - 5.6px) 88.5%,calc(100% - 3.9px) 94.6%,calc(100% - 1.3px) calc(100% - 5.1px),92.9% calc(100% - 4.5px),87.0% calc(100% - 2.9px),81.4% calc(100% - 1.9px),78.0% calc(100% - 5.6px),69.9% calc(100% - 6.2px),63.8% calc(100% - 2.8px),60.0% calc(100% - 4.5px),51.6% calc(100% - 6.9px),46.1% calc(100% - 1.8px),42.1% calc(100% - 2.3px),34.6% calc(100% - 0.5px),28.1% calc(100% - 4.1px),22.7% calc(100% - 4.2px),17.2% calc(100% - 3.2px),13.3% calc(100% - 3.4px),6.1% calc(100% - 6.1px),1.3px calc(100% - 1.1px),6.4px 95.7%,1.7px 88.6%,5.2px 85.5%,1.4px 80.3%,6.2px 74.0%,3.0px 67.3%,0.3px 64.5%,1.7px 58.5%,1.8px 53.6%,4.2px 46.8%,1.2px 42.8%,0.5px 36.0%,3.9px 32.6%,4.3px 25.7%,6.4px 20.2%,0.1px 15.1%,3.1px 9.2%,1.2px 4.9%);
+  --torn-face:polygon(3.4px 0.8px,6.2% 5.3px,15.1% 3.9px,20.7% 3.5px,25.3% 0.2px,31.5% 5.5px,40.8% 5.8px,44.9% 3.8px,53.3% 4.4px,59.3% 6.0px,65.1% 3.3px,74.2% 5.4px,80.9% 4.2px,87.8% 5.5px,92.8% 4.1px,calc(100% - 5.4px) 5.2px,calc(100% - 2.5px) 6.8%,calc(100% - 5.2px) 12.0%,calc(100% - 3.7px) 17.3%,calc(100% - 3.5px) 23.9%,calc(100% - 0.5px) 29.9%,calc(100% - 6.0px) 36.5%,calc(100% - 4.4px) 40.8%,calc(100% - 4.4px) 47.3%,calc(100% - 2.6px) 54.1%,calc(100% - 0.5px) 59.6%,calc(100% - 0.2px) 65.0%,calc(100% - 2.9px) 69.7%,calc(100% - 4.2px) 76.5%,calc(100% - 3.7px) 83.7%,calc(100% - 1.5px) 86.6%,calc(100% - 1.8px) 94.7%,calc(100% - 1.2px) calc(100% - 1.0px),94.8% calc(100% - 4.0px),86.4% calc(100% - 5.4px),79.4% calc(100% - 4.0px),72.2% calc(100% - 2.6px),67.8% calc(100% - 5.5px),61.4% calc(100% - 2.3px),53.6% calc(100% - 1.9px),45.3% calc(100% - 3.0px),41.3% calc(100% - 5.1px),34.1% calc(100% - 5.7px),25.8% calc(100% - 1.0px),19.8% calc(100% - 1.7px),12.3% calc(100% - 2.5px),7.1% calc(100% - 3.0px),1.9px calc(100% - 5.0px),5.9px 94.0%,0.4px 86.7%,5.2px 80.8%,4.3px 76.7%,1.9px 71.5%,0.1px 63.5%,2.7px 57.3%,5.0px 52.1%,0.8px 45.6%,3.8px 41.0%,3.8px 35.8%,4.8px 30.9%,4.1px 22.5%,2.9px 16.6%,0.1px 11.7%,4.3px 4.8%);
+  --torn-slip:polygon(1.4px 1.7px,8.5% 2.6px,15.9% 3.8px,22.6% 4.0px,32.5% 0.4px,40.3% 3.6px,44.6% 2.3px,54.4% 4.5px,61.0% 2.8px,70.9% 4.0px,78.8% 2.3px,85.3% 1.0px,93.3% 4.1px,calc(100% - 3.2px) 3.6px,calc(100% - 1.1px) 30.6%,calc(100% - 4.9px) 56.7%,calc(100% - 2.7px) 79.1%,calc(100% - 1.6px) calc(100% - 4.5px),93.8% calc(100% - 1.7px),82.8% calc(100% - 2.2px),77.1% calc(100% - 3.8px),69.2% calc(100% - 0.1px),62.9% calc(100% - 0.3px),55.1% calc(100% - 0.9px),45.4% calc(100% - 3.9px),36.9% calc(100% - 0.7px),30.8% calc(100% - 3.6px),24.5% calc(100% - 3.4px),17.3% calc(100% - 2.5px),9.6% calc(100% - 0.4px),1.1px calc(100% - 2.6px),1.5px 78.2%,3.2px 50.3%,4.2px 25.8%);
+}
+html[lang=ar]{--head:"Lalezar","IBM Plex Sans Arabic",sans-serif;--body:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif;--lead:1.12}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-synthesis-weight:none;color:var(--ink);font:400 1.0625rem/1.6 var(--body);overflow-x:clip}
+body,.wall{background-color:var(--plaster);background-image:url(i/plaster.jpg);background-size:720px;background-blend-mode:multiply}
+/* Sections without a colour of their own show the one wall behind them, so the plaster never breaks */
+.wall{--bg:var(--plaster);--fg:var(--ink)}
+html[lang=ar] body{line-height:1.8}
+html[lang=en] .ar,html[lang=ar] .en{display:none!important}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--head);font-weight:900;line-height:var(--lead);text-wrap:balance}
+html[lang=ar] :is(h1,h2,h3){font-weight:400}
+h2{font-size:clamp(2.6rem,6.4vw,5.2rem)}
+h3{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.12}
+html[lang=ar] h3{line-height:1.3}
+/* Latin words and numbers inside Arabic headings use the same face as the English page */
+html[lang=ar] .lt{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:.97em;line-height:1}
+html[lang=ar] .say h1{max-width:none;font-size:clamp(2.2rem,3.35vw,3.3rem);line-height:1.2}
+p{max-width:62ch;text-wrap:pretty}
+p+p{margin-top:.8em}
+b{font-weight:700}
+:focus-visible{outline:3px solid var(--focus,var(--red));outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip{position:absolute;inset-inline-start:-999px}.skip:focus{inset-inline-start:12px;top:12px;z-index:9;background:var(--paper);padding:12px}
+
+/* Top line */
+.top{position:relative;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:0 clamp(14px,2.4vw,32px);padding:14px var(--pad) 0}
+.top a,.top button{display:inline-flex;align-items:center;min-height:44px;font:500 1rem var(--body);color:inherit;text-decoration:none}
+.top .me{font-weight:700;margin-inline-end:auto}
+.top a:hover{text-decoration:underline}
+.top button,.top .contact{background:var(--ink);color:var(--paper);border:0;padding:0 18px;cursor:pointer}
+.top .contact{background:var(--red);color:#fff;font-weight:700;margin-inline-start:calc(clamp(14px,2.4vw,32px)*-1 + 8px)}
+.top button:hover{background:var(--petrol)}.top .contact:hover{background:var(--ink);text-decoration:none}
+
+/* Hero */
+.hero{position:relative;overflow:clip;isolation:isolate}
+.warn{position:relative;z-index:-1;font:700 clamp(4rem,13.8vw,15rem)/1.28 "Aref Ruqaa",serif;color:var(--red);text-align:center;white-space:nowrap;margin-top:clamp(-40px,-2.2vw,-8px)}
+/* The worn-paint mask is added only once its image has arrived, so the lettering never waits for it */
+.warn,.verdict{padding-bottom:.3em;margin-bottom:-.14em}
+.worn .warn,.worn .verdict,.worn .score>b::before{-webkit-mask:url(i/wear.webp) 0 0/720px;mask:url(i/wear.webp) 0 0/720px}
+.stage{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,3vw,48px);position:relative;align-items:start;padding:0 var(--pad) clamp(40px,4vw,64px);margin-top:-.9vw}
+.say{color:#F3F6F2;padding-top:clamp(40px,4vw,60px)}
+.stage::before{content:"";position:absolute;z-index:-1;inset:0;background-color:var(--petrol);background-image:url(i/plaster.jpg);background-size:720px;background-blend-mode:multiply;border-top:9px solid var(--petrol-deep)}
+.say h1{font-size:clamp(2.7rem,4.5vw,4.6rem);max-width:12ch;margin-bottom:.35em}
+.say p{font-size:1.0625rem;max-width:44ch}
+.ask{position:relative;isolation:isolate;display:grid;gap:2px;width:max-content;max-width:100%;margin-top:22px;padding:13px 26px 14px 24px;color:var(--ink);text-decoration:none;line-height:1.35;rotate:-.8deg;filter:drop-shadow(0 7px 9px rgba(5,25,25,.45));transition:rotate .2s}
+.ask::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--paper);clip-path:var(--torn-slip)}
+.nb{white-space:nowrap}
+.ask b{font:900 1.6rem/1.15 var(--head);color:var(--red)}html[lang=ar] .ask b{font-weight:400}
+.ask:hover{rotate:0deg}.ask:hover b{text-decoration:underline;text-decoration-thickness:2px}
+.say .sign{font-size:.9375rem;margin-top:.7em;opacity:.9}
+.posters{display:flex;justify-content:center;padding-inline:4.4%;margin-top:1.3vw}
+.poster{position:relative;flex:1 1 0;min-width:0;max-width:320px;margin-inline:-3.4%;text-decoration:none;transform:translateY(var(--y,0)) rotate(var(--r,0deg));transition:transform .28s cubic-bezier(.2,.8,.3,1)}
+.posters .poster:nth-child(1){--r:-3.2deg;--y:46px;z-index:2}.posters .poster:nth-child(2){--r:1.6deg;--y:-6px;z-index:3}
+.posters .poster:nth-child(3){--r:-1.2deg;--y:40px;z-index:1}.posters .poster:nth-child(4){--r:3.4deg;--y:12px;z-index:2}
+.poster:hover,.poster:focus-visible{z-index:6;transform:translateY(calc(var(--y) - 8px)) rotate(0) scale(1.04)}
+.sheet{position:relative}
+.sheet::before{content:"";position:absolute;inset:3% 2% .7%;background:rgba(10,22,20,.5);box-shadow:0 12px 22px 2px rgba(10,22,20,.5)}
+.cut{position:relative;background:var(--paper);padding:3.4%;clip-path:polygon(0 .6%,9% 0,21% .7%,34% .1%,48% .8%,61% 0,74% .6%,88% .1%,100% .7%,99.2% 12%,100% 26%,99.1% 39%,99.8% 53%,99% 67%,100% 81%,99.3% 92%,100% 99.4%,87% 100%,72% 99.3%,58% 99.9%,43% 99.2%,29% 100%,14% 99.4%,0 100%,.8% 88%,0 73%,.9% 58%,.1% 44%,.8% 30%,0 15%)}
+.cut>:is(img,video){width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.crease::after{content:"";position:absolute;inset:0;background:url(i/crease.webp) 0 0/100% 100%;pointer-events:none}
+
+/* Colour fields with a torn top edge */
+.field{position:relative;background-color:var(--bg);color:var(--fg);padding:clamp(56px,8vw,112px) var(--pad) clamp(68px,9vw,124px)}
+.field::before,.field::after{content:"";position:absolute;inset:-30px 0 auto;height:32px;background:#fff;-webkit-mask:var(--tear) var(--tx,0px) 0/900px 32px repeat-x;mask:var(--tear) var(--tx,0px) 0/900px 32px repeat-x;pointer-events:none}
+#films{--tx:-310px}#dokdo{--tx:-620px}#fayya{--tx:-170px}#more{--tx:-480px}#center{--tx:-760px}#plans{--tx:-240px}
+.field::after{inset-block-start:-23px;background:var(--bg);-webkit-mask-position:calc(var(--tx,0px) + 140px) 0;mask-position:calc(var(--tx,0px) + 140px) 0}
+.field.wall,.end.wall{background:none}
+.field.wall::after{background-image:url(i/plaster.jpg);background-size:720px;background-blend-mode:multiply}
+
+/* Plaster next to plaster has nothing to tear */
+.field.wall+.field.wall::before,.field.wall+.field.wall::after{display:none}
+
+/* Films */
+.lead-in p{font-size:1.1875rem;margin-top:.9em}
+.lead-in .fine{font-size:1rem;opacity:1}
+.film{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;gap:clamp(28px,5vw,80px)}
+.film.flip .show{order:2}
+.show{position:relative;display:grid;justify-items:center;margin-top:var(--room,0);padding-top:clamp(5rem,12.5vw,13rem)}
+.giant{font:400 clamp(9rem,24vw,25rem)/1 "Lalezar",sans-serif;color:var(--big);white-space:nowrap;pointer-events:none}
+.show>.giant{position:absolute;z-index:0;top:0;left:50%;transform:translate(-50%,var(--gy,-18%))}
+.stack{position:relative;z-index:1;width:min(100%,370px)}
+.player{position:relative;z-index:1;transform:rotate(var(--r,-1deg))}
+.player.on{transform:none}
+.player video{background:var(--big)}
+.player:has(video:focus-visible){outline:3px solid var(--focus);outline-offset:5px}
+/* The whole poster is the button; the paper label is only its sign */
+.play{font:inherit;position:absolute;z-index:2;inset:0;width:100%;display:flex;align-items:end;justify-content:center;padding:0 0 7%;background:none;border:0;cursor:pointer}
+.play .label{min-height:52px;padding:0 24px 0 20px;display:flex;align-items:center;gap:12px;background:var(--paper);color:var(--ink);font:700 1.0625rem var(--body);clip-path:polygon(0 6%,30% 0,64% 5%,100% 0,99% 48%,100% 96%,68% 100%,33% 95%,1% 100%,0 50%)}
+.play svg{width:18px;height:20px;fill:var(--red)}
+.play:hover .label{background:var(--red);color:#fff}.play:hover svg{fill:#fff}
+.on .play{display:none}
+.tag{position:absolute;z-index:3;padding:5px 14px 6px;background:var(--paper);color:var(--ink);font-weight:700;font-size:1rem;line-height:1.3;clip-path:polygon(0 8%,34% 0,70% 7%,100% 0,98.5% 52%,100% 94%,62% 100%,30% 93%,0 100%,1.5% 46%)}
+.tag:empty{display:none}
+.player>.tag{top:-17px;inset-inline-end:-14px;rotate:2.4deg}
+.player.on>.tag{top:-34px;inset-inline-end:0;rotate:0deg}
+/* Before and after: the version that was sent back, half behind the one that stayed */
+.twin{margin-inline-start:22%;width:min(66%,370px)}
+.back{position:absolute;z-index:0;inset-inline-start:-47%;bottom:3%;width:66%;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;rotate:-6deg;transition:rotate .25s,translate .25s}
+html[dir=rtl] .back{rotate:6deg}
+.back:hover{rotate:-3deg;translate:-3% 0}html[dir=rtl] .back:hover{rotate:3deg;translate:3% 0}
+.back .tag{top:-15px;inset-inline-start:-6px;text-align:start}
+.tell h3{font-size:clamp(2.4rem,4.6vw,4rem);line-height:var(--lead);margin-bottom:.35em}
+html[lang=ar] .tell h3{line-height:1.15}
+.kind{font-weight:500;margin-bottom:.9em}
+.cuts{display:flex;margin:0 0 1.4em;border:1.5px solid currentColor;width:max-content;max-width:100%}
+.cuts button{min-height:44px;padding:4px clamp(10px,3.4vw,18px);line-height:1.35;background:none;color:inherit;border:0;font:500 1rem var(--body);cursor:pointer}
+.cuts button[aria-pressed=true]{background:var(--fg);color:var(--bg);font-weight:700}
+.fine{font-size:.9375rem;margin-top:1.1em;opacity:.92}
+
+/* Three small films: three sheets pasted side by side, a swipe row on phones */
+.group .strip-wrap{margin-top:0}
+.cards{align-items:start!important;gap:clamp(16px,2vw,28px)!important}
+.card{position:relative;isolation:isolate;flex:0 0 min(82vw,350px);container-type:inline-size;scroll-snap-align:start;color:var(--fg);padding:26px 24px 34px;rotate:var(--tilt,0deg)}
+.card:nth-child(1){--tilt:-.7deg}.card:nth-child(2){--tilt:.5deg}.card:nth-child(3){--tilt:-.35deg}
+.paper{position:absolute;z-index:-1;inset:0;filter:drop-shadow(0 10px 12px rgba(10,22,20,.42))}
+.paper::before,.paper::after{content:"";position:absolute;inset:0;background:#fff;clip-path:var(--torn-sheet)}
+.paper::after{inset:5px 6px 6px 5px;background:var(--bg);clip-path:var(--torn-face)}
+.card .giant{font-size:min(52cqi,11.5rem);text-align:center;margin-bottom:var(--tuck,-.1em)}
+.card .stack{width:72cqi;margin-inline:auto}
+.card .play{padding-bottom:1.5%}
+.card .play .label{min-height:44px}
+.card .label{min-height:44px;padding:0 18px 0 15px;gap:10px;font-size:1rem}
+.card h3{font-size:1.9rem;margin:28px 0 .3em}
+.card .kind{font-size:1rem;line-height:1.5}
+.card .cuts button{padding:4px 12px}
+.card .fold{margin-top:18px}
+
+/* Folded notes. Plain by default; .slip is a strip of coloured paper */
+summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px;cursor:pointer;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:12px;height:12px;margin:-6px 4px 0;border:solid;border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .2s}
+[open]>summary::after{transform:translateY(6px) rotate(-135deg)}
+summary:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+.fold{border-block:1px solid color-mix(in srgb,currentColor 40%,transparent)}
+.fold>:last-child:not(summary){padding-bottom:14px}
+.slip{position:relative;isolation:isolate;color:var(--ct,var(--ink));padding:5px 22px 6px}
+.slip::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--c,var(--paper));clip-path:var(--torn-slip)}
+.slip>div{padding:2px 0 18px}
+.slip h3{font-size:1.5rem}
+
+/* The same short facts open every section: what it is, my job, what came of it */
+.field .kick,.paint .kick{display:flex;align-items:center;gap:12px;font-weight:700;font-size:1.0625rem;margin:0 0 .9em}
+.kick b,.index li b{flex:none;display:grid;place-items:center;width:2.1em;height:2.1em;background:var(--paper);color:var(--ink);font:900 1.3rem/1 "Big Shoulders Display",sans-serif;clip-path:polygon(0 6%,38% 0,97% 5%,100% 60%,95% 100%,40% 95%,3% 100%)}
+.kick+h2{margin-top:0}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(24px,3.4vw,52px);margin-top:clamp(26px,3vw,44px)}
+.facts.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.facts>div{border-top:2px solid currentColor;padding-top:12px}
+.facts dt{font:900 1.5rem/1.2 var(--head);margin-bottom:.3em}
+html[lang=ar] .facts dt{font-weight:400;font-size:1.7rem}
+.facts dd{font-size:1.0625rem;max-width:60ch}
+.sub{margin:.9em 0 .5em}
+/* Contents, under the first screen */
+.index{position:relative;color:#F3F6F2;background-color:var(--petrol);background-image:url(i/plaster.jpg);background-size:720px;background-blend-mode:multiply;padding:4px var(--pad) clamp(44px,5vw,70px)}
+.index h2{font-size:1.6rem;margin-bottom:14px}
+.index ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 clamp(16px,2vw,30px)}
+.index a{display:flex;flex-direction:column;gap:10px;height:100%;padding:14px 0 10px;border-top:2px solid currentColor;text-decoration:none;line-height:1.45}
+.index strong{display:block;font:900 1.5rem/1.2 var(--head);margin-bottom:.2em}
+html[lang=ar] .index strong{font-weight:400;font-size:1.65rem}
+.index a:hover strong{text-decoration:underline;text-decoration-thickness:2px}
+.index a:hover b{background:var(--red);color:#fff}
+@media (max-width:980px){
+  .facts,.facts.four{grid-template-columns:minmax(0,1fr);gap:20px}
+  .index ol{grid-template-columns:minmax(0,1fr)}
+  .index a{flex-direction:row;gap:16px;align-items:flex-start;padding:12px 0}
+}
+
+/* Case sections */
+.case-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:end}
+.case-head p{font-size:1.125rem}
+/* The number, painted on the wall, with the line-up pasted beside it */
+.score{display:grid;grid-template:"num pic" auto "what pic" 1fr/max-content minmax(0,340px);column-gap:clamp(24px,3.4vw,52px);margin-top:clamp(36px,4.6vw,64px)}
+.score>b{grid-area:num;position:relative;margin-block:-.12em -.14em;font:900 clamp(8rem,28vw,29rem)/1.04 "Big Shoulders Display",sans-serif;letter-spacing:-.012em;color:color-mix(in srgb,var(--fg) 60%,transparent);white-space:nowrap;direction:ltr}
+.score>b::before{content:attr(data-n);position:absolute;inset:0;color:var(--fg)}
+.score .what{grid-area:what;font:500 1.1875rem/1.5 var(--body);margin-top:clamp(40px,5.2vw,84px)}
+html[lang=ar] .score .what{line-height:1.7}
+.score figure{grid-area:pic}
+.score .poster{margin:0;max-width:none;--r:2.4deg;--y:0px}
+.score .cut>img{aspect-ratio:4/5}
+.score figcaption{font-size:1rem;line-height:1.5;margin-top:20px}
+html[lang=ar] .score figcaption{line-height:1.7}
+/* Reels to open on Instagram */
+.reels{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:18px clamp(28px,5vw,80px);align-items:center;margin-top:clamp(40px,5vw,72px)}
+.reels a{position:relative;isolation:isolate;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:center;color:var(--ink);text-decoration:none;padding:22px 30px 24px 26px;filter:drop-shadow(0 9px 10px rgba(60,0,0,.4));transition:rotate .2s}
+.reels a::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--paper);clip-path:var(--torn-slip)}
+.reels a:nth-child(1){rotate:-.8deg}.reels a:nth-child(2){rotate:.9deg;padding-block:12px 13px}
+.reels a:hover{rotate:0deg}.reels a:hover strong{color:#CE0706}
+.reels svg{width:30px;height:34px;fill:#CE0706}
+.reels strong{font:900 clamp(2rem,3.7vw,3.2rem)/1 var(--head)}
+.reels a:nth-child(2) strong{font-size:1.6rem;line-height:1.15}.reels a:nth-child(2) svg{width:20px;height:23px}
+html[lang=ar] .reels strong{font-weight:400;line-height:1.25}
+.reels span.note{grid-column:2;line-height:1.5}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px) clamp(28px,6vw,96px);margin-top:clamp(40px,5vw,72px);align-items:start}
+.cols h3{margin-bottom:.5em}
+.cols .slip h3{margin:0}
+.rows li{padding:.75em 0;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px}
+.rows li>span:last-child{font-weight:700;font-variant-numeric:tabular-nums}
+.cols .rows li>span:last-child{font:900 1.7rem/1.1 "Big Shoulders Display",sans-serif}
+.cols .rows .lead>span:last-child{font-size:2.6rem;line-height:.9}
+.fold .rows li:first-child{border-top:0}
+
+/* Strips of posts */
+.strip-wrap{margin-top:clamp(44px,6vw,84px)}
+.strip-top{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}
+.nudge{display:flex;gap:8px;flex:none}
+.nudge button{width:48px;height:48px;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer;display:grid;place-items:center}
+.nudge button:hover{background:var(--fg);color:var(--bg)}
+.nudge svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4}
+html[dir=rtl] .nudge svg{transform:scaleX(-1)}
+.strip{display:flex;align-items:center;gap:32px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;margin-inline:calc(var(--pad)*-1);padding:10px var(--pad) 22px;scroll-padding-inline:var(--pad);scrollbar-color:currentColor transparent}
+.strip img{height:clamp(300px,34vw,440px);width:auto;max-width:none;flex:none;scroll-snap-align:start;box-shadow:0 0 0 7px var(--paper),0 14px 24px 2px rgba(0,0,0,.32);margin-block:8px}
+.strip img:nth-child(odd){rotate:-.7deg}.strip img:nth-child(3n){rotate:.8deg}
+
+/* Bars */
+.bars li{display:grid;grid-template-columns:minmax(0,11.5rem) minmax(0,1fr);gap:4px 14px;align-items:center;padding:5px 0;line-height:1.35}
+.bars .bar{display:flex;align-items:center;gap:9px;font-weight:700;font-variant-numeric:tabular-nums}
+.bars .bar bdi{direction:ltr}
+.bars i{display:block;height:20px;width:calc(var(--v)*(100% - 3.6rem));min-width:3px;background:var(--bar,var(--red))}
+
+.horse{width:min(100%,620px);height:auto;margin-inline-start:auto}
+
+/* Plans: folded slips of coloured paper, pasted a little crooked */
+.planning{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:start}
+.planning h2{font-size:clamp(2.4rem,4.8vw,4rem);margin-bottom:.5em}
+.planning .fold{margin-top:1.2em}
+.slips{display:grid;gap:3px}
+.slips li{filter:drop-shadow(0 4px 5px rgba(10,22,20,.34))}
+.slips li:nth-child(odd){rotate:-.6deg;margin-inline:0 14px}.slips li:nth-child(even){rotate:.5deg;margin-inline:14px 0}
+.thumbs{display:flex;gap:18px;padding:16px 4px 4px}
+.thumbs img{width:112px;height:auto;box-shadow:0 0 0 5px var(--paper),0 8px 14px rgba(10,22,20,.3)}
+.thumbs img:nth-child(1),.early img:nth-child(1){rotate:-1.4deg}.thumbs img:nth-child(2),.early img:nth-child(2){rotate:1.4deg}
+.start{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:24px clamp(28px,5vw,80px);align-items:center;margin-top:clamp(40px,5vw,72px)}
+.start h3{margin-bottom:.3em}
+.early{display:flex;gap:clamp(16px,2.2vw,28px)}
+.early img{flex:0 1 150px;min-width:0;height:auto;box-shadow:0 0 0 6px var(--paper),0 10px 18px 2px rgba(10,22,20,.32)}
+
+/* The end of the joke. The hero's warning is back in full, with «ممنوع» (forbidden) painted out:
+   what is left reads «لصق الإعلانات», posting ads. Nothing covers the words; the flyer hangs below them. */
+.end{position:relative;overflow:clip;container-type:inline-size;isolation:isolate}
+.wallgrid{--F:clamp(340px,32cqi,500px);--edge:clamp(20px,3cqi,56px);
+  direction:ltr;display:grid;grid-template-columns:minmax(0,1fr) var(--F);column-gap:1.5cqi;padding:clamp(48px,6vw,90px) var(--edge) clamp(48px,6vw,84px)}
+html[dir=rtl] .wallgrid>*{direction:rtl}
+.verdict{grid-column:1/-1;grid-row:1;justify-self:center;padding-inline:.1em;font:700 13.8cqi/1.3 "Aref Ruqaa",serif;color:var(--red);white-space:nowrap}
+.no{position:relative;display:inline-block}
+.no::after{content:"";position:absolute;inset:42% -3% auto -5%;height:.17em;background:var(--ink);rotate:-5deg;clip-path:polygon(0 38%,3% 12%,17% 20%,34% 4%,52% 14%,71% 0,88% 12%,97% 6%,100% 34%,98% 62%,100% 80%,86% 88%,69% 80%,50% 98%,31% 86%,15% 100%,4% 82%,1% 66%)}
+.paste{grid-column:2;grid-row:2;z-index:2;margin-top:clamp(16px,2cqi,36px)}
+.flyer{position:relative;color:var(--ink);rotate:1.2deg;filter:drop-shadow(0 14px 16px rgba(5,22,22,.5));scroll-margin-top:24px}
+.flyer .leaf{position:relative;background:var(--paper);padding:clamp(24px,3vw,44px) clamp(22px,2.6vw,40px) clamp(30px,3.2vw,46px);clip-path:polygon(0 .9%,12% 0,27% 1.1%,41% .2%,58% 1.2%,73% .1%,88% .9%,100% 0,100% 98.8%,90% 100%,76% 98.9%,61% 99.9%,46% 98.8%,30% 100%,15% 99%,0 99.8%)}
+.flyer h2{font-size:clamp(2.6rem,3.8cqi,3.9rem);margin-bottom:.3em}
+.reach{margin-top:1.3em}
+.reach li{display:flex;align-items:center;gap:12px;border-top:1.5px solid var(--ink)}
+.reach li:last-child{border-bottom:1.5px solid var(--ink)}
+.reach a{flex:1;min-width:0;min-height:64px;padding:9px 0;text-decoration:none;font-weight:700;font-size:1.125rem;line-height:1.35}
+.reach a:hover bdi{color:var(--red);text-decoration:underline}
+.reach small{display:block;font-size:.875rem;font-weight:500}
+.reach bdi{display:block;overflow-wrap:anywhere}
+html[dir=rtl] .reach bdi{text-align:right}
+.copy{flex:none;min-height:44px;min-width:66px;padding:0 12px;background:var(--ink);color:var(--paper);border:0;font:500 .9375rem var(--body);cursor:pointer}
+.copy:hover{background:var(--red)}
+@media (max-width:380px){.reach li{gap:8px}.reach a{font-size:1rem}.copy{min-width:56px;padding:0 8px}}
+.paint{position:relative;grid-column:1;grid-row:2;color:#F3F6F2;padding:clamp(40px,4.6vw,64px) clamp(0px,3cqi,48px) 0 calc(var(--pad) - var(--edge))}
+.paint::before{content:"";position:absolute;z-index:-1;inset:0 -100vw -200vw;background-color:var(--petrol);background-image:url(i/plaster.jpg);background-size:720px;background-blend-mode:multiply;border-top:9px solid var(--petrol-deep)}
+.paint h2{font-size:clamp(2.4rem,4.4vw,3.8rem)}
+.paint .rows li>span{font-weight:400}
+.paint h3{margin:clamp(30px,3.4vw,46px) 0 .55em}
+.role{margin:1em 0;font-size:1.1875rem}
+.did{grid-column:1/-1;margin-top:.35em}
+.rows .did li{display:block;position:relative;border:0;padding:.18em 0;padding-inline-start:1.1em}
+.did li::before{content:"";position:absolute;inset-inline-start:0;top:.82em;width:.5em;height:2px;background:currentColor}
+.when{display:block;color:#FFC94D;font-weight:700;font-size:1.125rem}
+.paint .rows .did li>span,.paint .rows.skills li>span:last-child{font-weight:400}
+.two li{padding:.6em 0}
+@media (min-width:1200px){.two{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}}
+.paint .skills li{grid-template-columns:minmax(0,1fr)}
+.fineprint{margin-top:clamp(28px,3vw,44px);font-size:.9375rem}
+
+@media (max-width:1020px){
+  .cards{scroll-snap-type:x mandatory!important}
+  .group .strip-top{flex-wrap:wrap;gap:14px;justify-content:end;margin-bottom:12px}.group h2{flex:1 1 320px}
+}
+@media (min-width:1021px){
+  .group .nudge{display:none}.group .strip-top{margin-bottom:44px}
+  .cards{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible!important;margin:0!important;padding:0!important}
+  .card:nth-child(2){margin-top:34px}.card:nth-child(3){margin-top:12px}
+}
+@media (max-width:860px){
+  .top{gap:0 8px;padding-top:10px}.top .me{order:-3}.top button{order:-2;padding:0 14px}.top .contact{order:-1;margin:0;padding:0 15px}
+  .top::after{content:"";flex:0 0 100%;order:1}
+  .top .go{order:2;flex:none;font-size:.9375rem;margin-inline-end:auto}
+  .warn{font-size:20.5vw;line-height:1.02;white-space:normal;margin-top:2px;margin-bottom:-.18em}
+  .stage{grid-template-columns:minmax(0,1fr);margin-top:-2vw;gap:40px;padding-bottom:36px}
+  .posters{order:-1;padding:0 7%;margin-top:6vw}.posters .poster{margin-inline:-2.2%}.posters .poster:nth-child(1){--y:26px}.posters .poster:nth-child(3){--y:20px}.posters .poster:nth-child(2){--y:-14px}.posters .poster:nth-child(4){--y:-4px}
+  .stage::before{inset-block-start:40vw}.say{padding-top:0}
+  .say h1{font-size:clamp(2.4rem,10.4vw,4rem)}.say p{line-height:1.5}
+  .ask{margin-top:16px;padding-block:10px 11px}
+  .film,.case-head,.cols,.planning,.start,.reels{grid-template-columns:minmax(0,1fr)}
+  .film.flip .show{order:0}
+  .stack{width:min(74vw,330px)}
+  .show{margin-top:calc(var(--room,0vw)*2);padding-top:27vw}.show>.giant{font-size:46vw}
+  .twin{width:min(65vw,330px);justify-self:end;margin:0}
+  .back{width:68%;inset-inline-start:-41%}.back .tag{font-size:.9375rem;padding-inline:11px;inset-inline-start:4px;top:-22px;max-width:7rem}
+  .player>.tag{inset-inline-end:-8px}
+  .score{grid-template:"num num" auto "pic what" auto/40vw minmax(0,1fr);column-gap:20px}
+  .score>b{font-size:40vw}
+  .score .what{font-size:1.0625rem;margin-top:26px}.score figure{margin-top:30px}
+  .score figcaption{font-size:.9375rem}
+  .reels a{padding:18px 22px 20px 20px;gap:4px 14px}.reels svg{width:24px;height:28px}
+  .bars li{grid-template-columns:minmax(0,8.6rem) minmax(0,1fr);font-size:1rem}
+  .horse{margin-inline:auto;order:-1;max-width:340px}
+}
+/* Short phones: smaller posters, so the offer comes up sooner */
+@media (max-width:500px) and (max-height:720px){
+  .warn{font-size:19vw;margin-top:-2px}
+  .posters{padding-inline:15%}.stage{gap:32px}.stage::before{inset-block-start:25vw}
+  .say h1{font-size:2.3rem}.say p{font-size:1rem}
+}
+@media (min-width:981px) and (max-width:1200px){.reach a{font-size:1rem}}
+/* The CV is long: on wide screens the flyer stays beside it while you read */
+@media (min-width:981px) and (min-height:640px){.paste{position:sticky;top:20px;align-self:start}}
+/* Too narrow for two columns: the warning takes two lines, then the flyer, then the CV */
+@media (max-width:980px){
+  .wallgrid{grid-template-columns:minmax(0,1fr);padding-inline:var(--edge)}
+  .verdict{font-size:20.5cqi;line-height:1.12;white-space:normal;text-align:center}
+  .paste{grid-column:1;margin:18px 0 40px}
+  .flyer{width:min(100%,460px);margin-inline:auto}
+  .paint{grid-row:3;padding-inline:calc(var(--pad) - var(--edge))}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (max-width:380px){.top .me{font-size:.9375rem}.top button,.top .contact{padding:0 10px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#trident"><span class="en">Skip to the work</span><span class="ar">الانتقال إلى الأعمال</span></a>
+
+<header class="hero wall" id="top">
+  <nav class="top" aria-label="Main">
+    <a class="me" href="#top"><span class="en">Hassan Saddam Basim</span><span class="ar">حسن صدام باسم</span></a>
+    <a class="go" href="#trident">Trident</a>
+    <a class="go" href="#films"><span class="en">Ads</span><span class="ar">الإعلانات</span></a>
+    <a class="go" href="#center"><span class="en">Technical Center</span><span class="ar">المركز التقني</span></a>
+    <a class="go" href="#plans"><span class="en">Plans</span><span class="ar">الخطط</span></a>
+    <a class="go" href="#about"><span class="en">CV</span><span class="ar">السيرة</span></a>
+    <button type="button" id="lang"><span class="en" lang="ar">عربي</span><span class="ar" lang="en">English</span></button>
+    <a class="contact" href="#flyer"><span class="en">Contact</span><span class="ar">راسلني</span></a>
+  </nav>
+  <div class="warn" lang="ar" dir="rtl" aria-hidden="true">ممنوع لصق الإعلانات</div>
+  <div class="stage">
+    <div class="say">
+      <h1><span class="en">I make video ads and run social media.</span><span class="ar">أصنع إعلانات فيديو وأدير حسابات التواصل.</span></h1>
+      <p class="en">I'm Hassan, a marketer from Baghdad. I also design brand identities. I work in Arabic and English, and I use AI tools.</p>
+      <p class="ar">أنا حسن من بغداد، أعمل في التسويق وأصمم الهويات البصرية أيضاً. أعمل بالعربية والإنجليزية، وأستخدم أدوات الذكاء الاصطناعي.</p>
+      <p class="sign"><span class="en">The sign on the wall says “Post no ads”. I post them anyway.</span><span class="ar">اللافتة تمنع الإعلانات، وأنا ألصقها.</span></p>
+      <a class="ask" href="#flyer"><span class="en">Open to remote work: freelance, <span class="nb">part-time</span> or <span class="nb">full-time</span></span><span class="ar">أبحث عن عمل عن بُعد: <span class="nb">عمل حر</span> أو <span class="nb">دوام جزئي</span> أو <span class="nb">دوام كامل</span></span><b><span class="en">Write to me</span><span class="ar">راسلني</span></b></a>
+    </div>
+    <div class="posters" id="posters">
+      <a class="poster" href="#fayya" data-cut="1" aria-label="Fayya film"><div class="sheet"><div class="cut crease"><video muted loop playsinline preload="none" poster="i/loop-fayya.webp" data-src="v/loop-fayya.mp4" width="400" height="712"></video></div></div></a>
+      <a class="poster" href="#dokdo" data-cut="0" aria-label="ROUND LAB Dokdo film"><div class="sheet"><div class="cut crease"><video muted loop playsinline preload="none" poster="i/loop-dokdo.webp" data-src="v/loop-dokdo.mp4" width="400" height="712"></video></div></div></a>
+      <a class="poster" href="#trident" aria-label="Trident Co."><div class="sheet"><div class="cut crease"><img src="i/t-poll-ar.webp" width="400" height="712" alt=""></div></div></a>
+      <a class="poster" href="#neva" data-cut="0" aria-label="Néva film"><div class="sheet"><div class="cut crease"><video muted loop playsinline preload="none" poster="i/loop-neva.webp" data-src="v/loop-neva.mp4" width="400" height="712"></video></div></div></a>
+    </div>
+  </div>
+  <nav class="index" aria-label="On this page">
+    <h2><span class="en">What's on this page</span><span class="ar">محتوى الصفحة</span></h2>
+    <ol>
+      <li><a href="#trident"><b>1</b><span><strong><span class="en">Trident Co.</span><span class="ar">الرمح الثلاثي (<span class="lt">Trident</span>)</span></strong><span class="en">A real job for one month. Their new page got 9,486 views in week one.</span><span class="ar">وظيفة حقيقية لمدة شهر. حصلت صفحتهم الجديدة على 9,486 مشاهدة في أسبوعها الأول.</span></span></a></li>
+      <li><a href="#films"><b>2</b><span><strong><span class="en">Video ads</span><span class="ar">إعلانات الفيديو</span></strong><span class="en">Practice projects. Ten short ads for five products.</span><span class="ar">مشاريع تدريبية: 10 إعلانات قصيرة لـ 5 منتجات.</span></span></a></li>
+      <li><a href="#center"><b>3</b><span><strong><span class="en">Technical Center</span><span class="ar">المركز التقني</span></strong><span class="en">Brand identity for a car workshop in Baghdad.</span><span class="ar">هوية بصرية لمركز سيارات في بغداد.</span></span></a></li>
+      <li><a href="#plans"><b>4</b><span><strong><span class="en">Research and plans</span><span class="ar">البحث والخطط</span></strong><span class="en">What I check and plan before I post.</span><span class="ar">ما أراجعه وأخططه قبل النشر.</span></span></a></li>
+      <li><a href="#about"><b>5</b><span><strong><span class="en">My CV</span><span class="ar">السيرة الذاتية</span></strong><span class="en">Experience, skills and education.</span><span class="ar">الخبرة والمهارات والتعليم.</span></span></a></li>
+    </ol>
+  </nav>
+</header>
+
+<main>
+<section class="field" id="trident" style="--bg:#CE0706;--fg:#F4F1EA;--focus:#fff">
+  <p class="kick"><b>1</b><span class="en">Real job, one month</span><span class="ar">وظيفة حقيقية، شهر واحد</span></p>
+  <h2><span class="en">Trident Co.: I ran their marketing for one month</span><span class="ar">الرمح الثلاثي: أدرت تسويق الشركة لمدة شهر</span></h2>
+  <dl class="facts">
+    <div><dt><span class="en">The company</span><span class="ar">الشركة</span></dt><dd><span class="en">Trident (Trident Surface Solutions) coats floors and roofs across Iraq. It has worked since 2017, but its social page started from zero.</span><span class="ar">الرمح الثلاثي (Trident Surface Solutions) شركة تعالج الأرضيات والأسطح في أنحاء العراق منذ 2017، لكن صفحتها بدأت من الصفر.</span></dd></div>
+    <div><dt><span class="en">My job</span><span class="ar">عملي</span></dt><dd><span class="en">Part-time marketing manager for one month, October 2026. I scripted and edited every Reel, working with Claude. I designed the posts, planned the calendar, and wrote the brand guide, reply guide and crisis plan. I also answered about 20 customer enquiries.</span><span class="ar">إدارة التسويق بدوام جزئي لمدة شهر واحد، تشرين الأول 2026. كتبت كل فيديو وعملت مونتاجه بمساعدة Claude، وصممت المنشورات، ووضعت جدول النشر ودليل الهوية ودليل الردود وخطة الأزمات. وأجبت عن نحو 20 استفساراً من الزبائن.</span></dd></div>
+    <div><dt><span class="en">The result</span><span class="ar">النتيجة</span></dt><dd><span class="en">A brand new page got 9,486 views in its first week.</span><span class="ar">صفحة جديدة حصلت على 9,486 مشاهدة في أسبوعها الأول.</span></dd></div>
+  </dl>
+  <div class="score">
+    <b aria-hidden="true" data-n="9,486">9,486</b>
+    <div class="what">
+      <p class="en">Views in week one, from 4 posts. They reached 5,204 people, and 96.5% were not followers. Friends also watched and followed in the first two weeks, so part of this is their support. Source: Instagram insights, October 2026.</p>
+      <p class="ar">مشاهدة في الأسبوع الأول، من 4 منشورات. وصلت إلى 5,204 أشخاص، 96.5% منهم من غير المتابعين. شاهد أصدقائي الصفحة وتابعوها أيضاً في أول أسبوعين، فجزء من هذا الرقم بفضلهم. المصدر: إحصاءات Instagram، تشرين الأول 2026.</p>
+    </div>
+    <figure>
+      <div class="poster"><div class="sheet"><div class="cut crease"><img src="i/t-lineup.webp" alt="Carousel cover: a police line-up of four contractor types" loading="lazy" width="540" height="675"></div></div></div>
+    </figure>
+  </div>
+  <div class="reels">
+    <a href="https://www.instagram.com/reel/DekSXXlItCz/" rel="noopener"><svg viewBox="0 0 18 20" aria-hidden="true"><path d="M0 0l18 10L0 20z"/></svg><strong><span class="en">Watch: epoxy or tiles?</span><span class="ar">شاهد: «إيبوكسي لو كاشي؟»</span></strong><span class="note"><span class="en">I wrote it and edited it from on-site footage. Opens on Instagram. It got 330 likes, 75 comments and 19 saves, my most saved post. Counted on 30 October 2026.</span><span class="ar">كتبته وعملت مونتاجه من تصوير الموقع. يُفتح في Instagram. حصل على 330 إعجاباً و&nbsp;75 تعليقاً و&nbsp;19 حفظاً، وهو أكثر منشوراتي حفظاً. الأرقام بتاريخ 30 تشرين الأول 2026.</span></span></a>
+    <a href="https://www.instagram.com/reel/DepVh6WoTbL/" rel="noopener"><svg viewBox="0 0 18 20" aria-hidden="true"><path d="M0 0l18 10L0 20z"/></svg><strong><span class="en">Watch: 5 problems, part 1</span><span class="ar">شاهد: «<span class="lt">5</span> مشاكل»، الجزء الأول</span></strong></a>
+  </div>
+
+  <div class="strip-wrap">
+    <div class="strip-top"><h3><span class="en">Posts I designed, in Arabic and English</span><span class="ar">منشورات صممتها، بالعربية والإنجليزية</span></h3><div class="nudge"></div></div>
+    <div class="strip" tabindex="0" role="region" aria-label="Trident designs">
+      <img src="i/t-signs-ar.webp" alt="Red cover: 3 signs your roof needs insulation, in Arabic" loading="lazy" width="560" height="700">
+      <img src="i/t-talk.webp" alt="Carousel cover: a cracked wall says, if your roof could talk" loading="lazy" width="540" height="675">
+      <img src="i/t-2017-ar.webp" alt="Black post: working since 2017" loading="lazy" width="560" height="700">
+      <img src="i/t-poll-en.webp" alt="Story poll: what do you need this winter?" loading="lazy" width="560" height="996">
+      <img src="i/t-foam-ar.webp" alt="Navy post about foam insulation" loading="lazy" width="560" height="700">
+      <img src="i/t-services-ar.webp" alt="Red square listing four services" loading="lazy" width="560" height="560">
+      <img src="i/t-signs-en.webp" alt="Red cover: 3 signs your roof needs insulation" loading="lazy" width="560" height="700">
+      <img src="i/t-roof-en.webp" alt="Navy post: not sure about your roof?" loading="lazy" width="560" height="700">
+      <img src="i/t-visit-ar.webp" alt="Navy square: free visit in three steps" loading="lazy" width="560" height="560">
+      <img src="i/t-systems-en.webp" alt="Red Story: four systems, one standard" loading="lazy" width="560" height="996">
+    </div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <h3><span class="en">The best Reel, week one</span><span class="ar">أفضل فيديو في الأسبوع الأول</span></h3>
+      <ul class="rows">
+        <li class="lead"><span><span class="en">Views</span><span class="ar">المشاهدات</span></span><span>4,508</span></li>
+        <li class="lead"><span><span class="en">Shares</span><span class="ar">المشاركات</span></span><span>95</span></li>
+      </ul>
+      <details class="fold">
+        <summary><span class="en">More numbers</span><span class="ar">أرقام أخرى</span></summary>
+        <ul class="rows">
+          <li><span><span class="en">People reached by the second Reel</span><span class="ar">وصول الفيديو الثاني</span></span><span>2,648</span></li>
+          <li><span><span class="en">People reached by the first carousel</span><span class="ar">وصول أول منشور متعدد الصور</span></span><span>307</span></li>
+          <li><span><span class="en">People who commented the keyword I asked for, in its first week</span><span class="ar">عدد الذين علّقوا بالكلمة المطلوبة خلال أول أسبوع</span></span><span>6</span></li>
+        </ul>
+      </details>
+    </div>
+    <div>
+      <details class="slip">
+        <summary><h3><span class="en">What I would do differently</span><span class="ar">ما الذي سأغيّره</span></h3></summary>
+        <div>
+          <p class="en">I'd put the comparison photo in the very first frame, because about two thirds of viewers skipped early. I'd finish the “5 problems” series that I started. And I'd never leave a gap: the week after posting stopped, reach fell 93%.</p>
+          <p class="ar">سأضع صورة المقارنة في اللقطة الأولى، لأن نحو ثلثي المشاهدين غادروا مبكراً. وسأكمل سلسلة «5 مشاكل» التي بدأتها. ولن أترك انقطاعاً في النشر: في الأسبوع الذي جاء بعد توقف النشر، انخفض الوصول 93%.</p>
+        </div>
+      </details>
+      <p class="fine en">A small sample: 12 posts in total. I have no sales figures, so I don't claim any.</p>
+      <p class="fine ar">العينة صغيرة: 12 منشوراً في المجموع. لا أملك أرقام مبيعات، لذلك لا أدّعي شيئاً عنها.</p>
+    </div>
+  </div>
+</section>
+
+<section class="field wall lead-in" id="films">
+  <p class="kick"><b>2</b><span class="en">Practice projects, not client work</span><span class="ar">مشاريع تدريبية، ليست لزبائن</span></p>
+  <h2><span class="en">Video ads I made</span><span class="ar">إعلانات فيديو صنعتها</span></h2>
+  <dl class="facts">
+    <div><dt><span class="en">What they are</span><span class="ar">ما هي</span></dt><dd><span class="en">Ten short ads for five products, all made in December 2026 to show how I work. Press play on any poster.</span><span class="ar">10 إعلانات قصيرة لـ 5 منتجات، صنعتها كلها في كانون الأول 2026 لأعرض طريقة عملي. اضغط على أي ملصق لتشغيله.</span></dd></div>
+    <div><dt><span class="en">My job</span><span class="ar">عملي</span></dt><dd><span class="en">I set the idea, made the choices, sent back what was weak and approved the final version.</span><span class="ar">وضعت الفكرة، واخترت، وأعدت ما كان ضعيفاً، ووافقت على النسخة النهائية.</span></dd></div>
+    <div><dt><span class="en">Tools</span><span class="ar">الأدوات</span></dt><dd><span class="en">AI tools made the pictures and animation: ChatGPT for images, some of the films and help with direction, Claude for animation. The 3D is in Blender.</span><span class="ar">الصور والتحريك بأدوات الذكاء الاصطناعي: &rlm;ChatGPT للصور وبعض الأفلام والمساعدة في الإخراج، و Claude للتحريك. الأفلام ثلاثية الأبعاد في Blender.</span></dd></div>
+  </dl>
+</section>
+
+<!-- Both film groups are written by the FILMS list in the script below -->
+<div id="filmlist"></div>
+
+<section class="field wall group films" id="more">
+  <div class="strip-wrap">
+    <div class="strip-top"><h2><span class="en">Ads for three more products</span><span class="ar">إعلانات لـ <span class="lt">3</span> منتجات أخرى</span></h2><div class="nudge"></div></div>
+    <div class="strip cards" id="cards" role="region" aria-label="Three more products"></div>
+  </div>
+</section>
+
+<!-- TECHNICAL CENTER: to take it off the page, delete from here to "end of Technical Center".
+     The page closes up by itself and its menu link goes too. It is also named in one plan slip, one CV row and the claude:search line. -->
+<section class="field" id="center" style="--bg:#072457;--fg:#F3F1EC;--big:#0F3570;--focus:#F26B21">
+  <div class="case-head">
+    <div>
+      <p class="kick"><b>3</b><span class="en">Brand identity, December 2026</span><span class="ar">هوية بصرية، كانون الأول 2026</span></p>
+      <h2><span class="en">Technical Center: a brand identity for a Ford workshop</span><span class="ar">المركز التقني: هوية بصرية لمركز متخصص بسيارات فورد</span></h2>
+    </div>
+    <img class="horse" src="i/horse.webp" alt="White leaping horse with two orange stripes" loading="lazy" width="900" height="705">
+  </div>
+  <dl class="facts four">
+    <div><dt><span class="en">The company</span><span class="ar">الشركة</span></dt><dd><span class="en">An independent Ford specialist in Baghdad, not affiliated with Ford. It had three social pages and no shared look.</span><span class="ar">مركز مستقل في بغداد متخصص بسيارات فورد، ولا يتبع شركة فورد. كانت له 3 صفحات بلا شكل موحّد.</span></dd></div>
+    <div><dt><span class="en">My job</span><span class="ar">عملي</span></dt><dd><span class="en">I directed a full identity, made with AI tools: logo, colours, type, voice and 25 templates in Arabic and English.</span><span class="ar">أشرفت على تصميم هوية كاملة بأدوات الذكاء الاصطناعي: الشعار والألوان والخطوط وأسلوب الكتابة و&nbsp;25 قالباً بالعربية والإنجليزية.</span></dd></div>
+    <div><dt><span class="en">The idea</span><span class="ar">الفكرة</span></dt><dd><span class="en">No Baghdad page I checked was posting difficult Ford repairs every week. So the brand is built around a numbered series, <span lang="ar">«المهمة الصعبة»</span> (The Hard Job): the symptom, the test, the cause, the fix.</span><span class="ar">لم أجد بين الصفحات التي راجعتها في بغداد صفحة تنشر إصلاحات فورد الصعبة كل أسبوع. لذلك بنيت الهوية حول سلسلة مرقّمة اسمها «المهمة الصعبة»: المشكلة، الفحص، السبب، الإصلاح.</span></dd></div>
+    <div><dt><span class="en">Where it stands</span><span class="ar">المرحلة الحالية</span></dt><dd><span class="en">The kit is finished. The marketing starts in summer 2027, so there are no results yet. Case numbers and car details in these templates are sample text.</span><span class="ar">الهوية جاهزة. يبدأ التسويق في صيف 2027، لذلك لا توجد نتائج بعد. أرقام المهمات وتفاصيل السيارات في هذه القوالب أمثلة فقط.</span></dd></div>
+  </dl>
+  <div class="strip-wrap">
+    <div class="strip-top"><h3><span class="en">From the 25 templates</span><span class="ar">من القوالب الـ <span class="lt">25</span></span></h3><div class="nudge"></div></div>
+    <div class="strip" tabindex="0" role="region" aria-label="Technical Center templates">
+      <img src="i/f-carousel-1-cover-ar.webp" alt="Hard Job cover: an F-150 that went around three garages" loading="lazy" width="560" height="700">
+      <img src="i/f-post-warning-en.webp" alt="Warning post: don't ignore this noise" loading="lazy" width="560" height="700">
+      <img src="i/f-story-book-ar.webp" alt="Booking Story in Arabic" loading="lazy" width="560" height="996">
+      <img src="i/f-carousel-3-diagnosis-ar.webp" alt="Diagnosis slide: how we found the fault" loading="lazy" width="560" height="700">
+      <img src="i/f-square-services-ar.webp" alt="Services square in Arabic" loading="lazy" width="560" height="560">
+      <img src="i/f-story-poll-ar.webp" alt="Poll Story: what do you drive?" loading="lazy" width="560" height="996">
+      <img src="i/f-square-tip-en.webp" alt="Tip: gearbox oil isn't for life" loading="lazy" width="560" height="560">
+      <img src="i/f-post-warning-ar.webp" alt="Warning post in Arabic" loading="lazy" width="560" height="700">
+      <img src="i/f-video-end-card-en.webp" alt="Video end card" loading="lazy" width="560" height="996">
+      <img src="i/f-square-steps-ar.webp" alt="Three steps to get your car back" loading="lazy" width="560" height="560">
+    </div>
+  </div>
+</section>
+<!-- end of Technical Center -->
+
+<section class="field wall" id="plans">
+  <div class="planning">
+    <div>
+      <p class="kick"><b>4</b><span class="en">How I plan</span><span class="ar">كيف أخطط</span></p>
+      <h2><span class="en">Research and plans</span><span class="ar">البحث والخطط</span></h2>
+      <h3 class="sub"><span class="en">What I learned from 10 accounts before Trident's first post</span><span class="ar">ماذا تعلمت من 10 حسابات قبل أول منشور لـ <span class="lt">Trident</span></span></h3>
+      <p class="en">I went through them post by post. What gets views is not always what brings buyers: one account passed 3.9 million views on something off topic, while its real epoxy posts got about 200. So the plan put bookings first and followers second.</p>
+      <p class="ar">راجعتها منشوراً منشوراً. ما يجلب المشاهدات لا يجلب الزبائن دائماً: تجاوز أحد الحسابات 3.9 مليون مشاهدة بمحتوى خارج تخصصه، بينما حصلت منشورات الإيبوكسي فيه على نحو 200. لذلك وضعت الخطة الحجوزات أولاً والمتابعين ثانياً.</p>
+      <details class="fold">
+        <summary><span class="en">See the numbers</span><span class="ar">عرض الأرقام</span></summary>
+        <div>
+          <h3><span class="en">One top clip of each kind, against that account's normal post</span><span class="ar">أفضل مقطع من كل نوع، مقارنة بالمنشور المعتاد في الحساب نفسه</span></h3>
+          <p style="margin:.6em 0 .9em"><span class="en">422× means 422 times the views of a normal post. One example of each kind, so it is a hint, not proof. Read on 2 October 2026.</span><span class="ar">422× تعني 422 ضعف مشاهدات المنشور المعتاد. مثال واحد من كل نوع، فهو مؤشر وليس دليلاً. الأرقام بتاريخ 2 تشرين الأول 2026.</span></p>
+          <ul class="bars">
+        <li><span><span class="en">Satisfying close-up</span><span class="ar">لقطة قريبة مريحة للعين</span></span><span class="bar"><i style="--v:1"></i><bdi dir="ltr">422×</bdi></span></li>
+        <li><span><span class="en">Odd object</span><span class="ar">شيء غريب</span></span><span class="bar"><i style="--v:.784"></i><bdi dir="ltr">331×</bdi></span></li>
+        <li><span><span class="en">Luxury reveal</span><span class="ar">مكان فاخر</span></span><span class="bar"><i style="--v:.246"></i><bdi dir="ltr">104×</bdi></span></li>
+        <li><span><span class="en">Named project and place</span><span class="ar">مشروع ومكان بالاسم</span></span><span class="bar"><i style="--v:.126"></i><bdi dir="ltr">53×</bdi></span></li>
+        <li><span><span class="en">Customer collaboration</span><span class="ar">تعاون مع زبون</span></span><span class="bar"><i style="--v:.059"></i><bdi dir="ltr">25×</bdi></span></li>
+        <li><span><span class="en">Answering a follower</span><span class="ar">الرد على متابع</span></span><span class="bar"><i style="--v:.038"></i><bdi dir="ltr">16×</bdi></span></li>
+        <li><span><span class="en">Teaching the buyer</span><span class="ar">محتوى يشرح للمشتري</span></span><span class="bar"><i style="--v:.016;--bar:var(--petrol)"></i><bdi dir="ltr">6.9×</bdi></span></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+    <ul class="slips">
+      <li><details class="slip" style="--c:#C90D0B;--ct:#F4F1EA"><summary><h3><span class="en">Trident launch plan</span><span class="ar">خطة إطلاق <span class="lt">Trident</span></span></h3></summary><div><p class="en">A six-part opening series, <span lang="ar">«نراويك»</span> (We'll show you), with three hooks written for every Reel.</p><p class="ar">سلسلة افتتاحية من 6 أجزاء بعنوان «نراويك»، مع 3 افتتاحيات مكتوبة لكل فيديو.</p></div></details></li>
+      <li><details class="slip" style="--c:#FBFAF6"><summary><h3><span class="en">Carousel idea bank</span><span class="ar">بنك أفكار المنشورات</span></h3></summary><div><p class="en">15 written and designed ideas, from a wall that finally speaks to a police line-up of contractors.</p><p class="ar">15 فكرة مكتوبة ومصممة، من «لو سطحك يحچي» إلى «أنواع الأسطوات».</p><div class="thumbs"><img src="i/t-talk.webp" alt="Carousel cover: if your roof could talk" loading="lazy" width="540" height="675"><img src="i/t-lineup.webp" alt="Carousel cover: a line-up of contractor types" loading="lazy" width="540" height="675"></div></div></details></li>
+      <li><details class="slip" style="--c:#EDB24B"><summary><h3><span class="en">First ad test</span><span class="ar">أول تجربة إعلانية</span></h3></summary><div><p class="en">A plan for a $70, seven-day WhatsApp test for epoxy, with two captions to compare.</p><p class="ar">خطة إعلان واتساب للإيبوكسي: 7 أيام بميزانية 70 دولاراً، مع نصّين للمقارنة.</p></div></details></li>
+      <li><details class="slip" style="--c:#072457;--ct:#F3F1EC"><summary><h3><span class="en">Technical Center audit</span><span class="ar">مراجعة صفحات المركز التقني</span></h3></summary><div><p class="en">Every page and the main rivals checked in one day, ending in a content gap the workshop can own.</p><p class="ar">راجعت كل الصفحات وأهم المنافسين في يوم واحد، وحددت فجوة في المحتوى يستطيع المركز أن يملأها.</p></div></details></li>
+      <li><details class="slip" style="--c:#8FE0CB"><summary><h3><span class="en"><span lang="ar">«هَندِسها»</span> podcast</span><span class="ar">بودكاست «هَندِسها»</span></h3></summary><div><p class="en">A concept brief for the IEEE student branch at Al-Nahrain University, October 2026.</p><p class="ar">فكرة بودكاست مكتوبة لفرع IEEE الطلابي في جامعة النهرين، تشرين الأول 2026.</p></div></details></li>
+    </ul>
+  </div>
+  <div class="start">
+    <div>
+      <h3><span class="en">Early posts</span><span class="ar">أولى المنشورات</span></h3>
+      <p class="en">Food posts for Khafaif, made in Canva in July 2026. I keep them here to show where I started.</p>
+      <p class="ar">منشورات طعام لـ «خفايف»، صممتها في Canva في تموز 2026. أبقيتها هنا لتروا من أين بدأت.</p>
+    </div>
+    <div class="early"><img src="i/k-manoosh.webp" alt="Khafaif manaqish post" loading="lazy" width="400" height="500"><img src="i/k-pizza.webp" alt="Khafaif pizza offer post" loading="lazy" width="400" height="500"><img src="i/k-cards.webp" alt="Khafaif playing cards post" loading="lazy" width="400" height="500"></div>
+  </div>
+</section>
+
+<section class="end wall" id="end">
+  <div class="wallgrid">
+    <div class="verdict" lang="ar" dir="rtl" aria-hidden="true"><span class="no">ممنوع</span> لصق الإعلانات</div>
+    <div class="paste">
+      <div class="flyer" id="flyer">
+        <div class="leaf">
+          <h2><span class="en">Want to work with me?</span><span class="ar">هل تريد أن نعمل معاً؟</span></h2>
+          <p class="en">I'm looking for work in video editing, content, social media, graphic design and motion. Remote from Baghdad: freelance, part-time or full-time. My hours are flexible. Send me your page or product and tell me what you need.</p>
+          <p class="ar">أبحث عن عمل في المونتاج وصناعة المحتوى وإدارة التواصل الاجتماعي والتصميم والرسوم المتحركة. عن بُعد من بغداد: عمل حر أو دوام جزئي أو دوام كامل. أوقاتي مرنة. أرسل لي رابط صفحتك أو منتجك واكتب ما تحتاجه.</p>
+          <ul class="reach" id="reach"></ul>
+        </div>
+        <!-- CONTACT: change the CONTACT list in the script; it fills these rows -->
+      </div>
+    </div>
+    <div class="paint" id="about">
+      <p class="kick"><b>5</b><span class="en">Experience, skills and education</span><span class="ar">الخبرة والمهارات والتعليم</span></p>
+      <h2><span class="en">My CV</span><span class="ar">السيرة الذاتية</span></h2>
+      <p class="role"><b><span class="en">Hassan Saddam Basim</span><span class="ar">حسن صدام باسم</span></b><br><span class="en">Social Media Specialist &amp; Content Creator<br>Digital Marketing &amp; Brand<br>Baghdad, Iraq</span><span class="ar">إدارة التواصل الاجتماعي وصناعة المحتوى<br>التسويق الرقمي والعلامات التجارية<br>بغداد، العراق</span></p>
+      <p class="en">I build brands from zero: identity, content strategy, short-form video, design and community management. At Trident Surface Solutions I was the only marketer. I also write copy in Arabic and English, present, and photograph events, and I use Claude and ChatGPT to build workflows that make more content, faster.</p>
+      <p class="ar">أبني العلامات التجارية من الصفر: الهوية واستراتيجية المحتوى والفيديو القصير والتصميم وإدارة المجتمع. في Trident Surface Solutions كنت المسؤول الوحيد عن التسويق. أكتب المحتوى بالعربية والإنجليزية، وأقدّم، وأصوّر الفعاليات، وأستخدم Claude و ChatGPT لإنتاج محتوى أكثر في وقت أقل.</p>
+      <h3><span class="en">Work experience</span><span class="ar">الخبرة العملية</span></h3>
+      <ul class="rows">
+        <li><span><b><span class="en">Technical Center for Ford Services</span><span class="ar">المركز التقني لخدمات فورد</span></b><span class="when"><span class="en">2026 to now</span><span class="ar">2026 حتى الآن</span></span><span class="en">Baghdad, Iraq. Part-time</span><span class="ar">بغداد، العراق. دوام جزئي</span></span><ul class="did"><li><span class="en">Built the company's first brand identity from scratch: colours, typography, tone of voice and brand guidelines.</span><span class="ar">بناء أول هوية للمركز من الصفر: الألوان والخطوط ونبرة الكتابة وقواعد الاستخدام.</span></li><li><span class="en">Developing its social media system before launch: content plan, publishing process, graphic and Story templates, and Reel formats.</span><span class="ar">إعداد نظام التواصل الاجتماعي قبل الإطلاق: خطة المحتوى وطريقة النشر وقوالب المنشورات والقصص وأشكال الفيديو.</span></li></ul></li>
+        <li><span><b><span class="en">Marketing Manager, part-time</span><span class="ar">إدارة التسويق، دوام جزئي</span></b><span class="when"><span class="en">Oct 2026 (one month)</span><span class="ar">تشرين الأول 2026 (شهر واحد)</span></span><span class="en">Trident Surface Solutions, Iraq</span><span class="ar"><bdi dir="ltr">Trident Surface Solutions</bdi>، العراق</span></span><ul class="did"><li><span class="en">The only marketer: strategy, production, publishing and community management.</span><span class="ar">المسؤول الوحيد عن التسويق: الاستراتيجية والإنتاج والنشر والتواصل مع المتابعين.</span></li><li><span class="en">Created the brand guide: colours, typography, tone of voice and design rules.</span><span class="ar">إعداد دليل الهوية: الألوان والخطوط ونبرة الكتابة وقواعد التصميم.</span></li><li><span class="en">Planned the content calendar around Iraqi occasions, and wrote Reel and TikTok scripts in Iraqi Arabic with hooks, shot lists and on-screen text.</span><span class="ar">تخطيط جدول المحتوى حول المناسبات العراقية، وكتابة سيناريوهات الفيديو لـ Instagram و TikTok باللهجة العراقية، مع الجمل الافتتاحية وقوائم اللقطات والنصوص على الشاشة.</span></li><li><span class="en">Edited every Reel from on-site footage in DaVinci Resolve and CapCut. The top one got 4,508 views in week one.</span><span class="ar">مونتاج كل الفيديوهات من تصوير المواقع في DaVinci Resolve و CapCut. حصل أفضلها على 4,508 مشاهدات في الأسبوع الأول.</span></li><li><span class="en">Designed the posts, carousels, Stories and animated posts.</span><span class="ar">تصميم المنشورات الثابتة والمتحركة ومتعددة الصور والقصص.</span></li><li><span class="en">Wrote a reply library for comments, DMs and WhatsApp, with steps to qualify leads, and a crisis response plan. Handled about 20 customer enquiries.</span><span class="ar">كتابة مكتبة ردود للتعليقات والرسائل وواتساب، مع أسئلة لمعرفة الزبون الجاد، وخطة للأزمات. الرد على نحو 20 استفساراً.</span></li><li><span class="en">Researched trends and competitors, and built Claude workflows to speed up ideas, scripts and design.</span><span class="ar">دراسة الاتجاهات والمنافسين، وبناء طرق عمل مع Claude لتسريع الأفكار والسيناريوهات والتصميم.</span></li></ul></li>
+        <li><span><b><span class="en">Photography Intern</span><span class="ar">تدريب في التصوير</span></b><span class="when"><span class="en">2026 (three months)</span><span class="ar">2026 (3 أشهر)</span></span><span class="en">Hub 200, Baghdad, Iraq</span><span class="ar"><bdi dir="ltr">Hub 200</bdi>، بغداد، العراق</span></span><ul class="did"><li><span class="en">Photographed a hackathon, Women in Tech and Global Entrepreneurship Week.</span><span class="ar">تصوير هاكاثون وفعالية Women in Tech وأسبوع ريادة الأعمال العالمي.</span></li><li><span class="en">Covered official visits, including the Ambassador of Finland and a United States delegation.</span><span class="ar">تغطية زيارات رسمية، منها زيارة سفير فنلندا ووفد من الولايات المتحدة.</span></li></ul></li>
+      </ul>
+      <h3><span class="en">Education</span><span class="ar">التعليم</span></h3>
+      <ul class="rows">
+        <li><span><b><span class="en">BSc in Mechanical Engineering</span><span class="ar">بكالوريوس الهندسة الميكانيكية</span></b><span class="when"><span class="en">Expected 2030</span><span class="ar">التخرج المتوقع 2030</span></span><span class="en">College of Engineering, Al-Nahrain University, Baghdad</span><span class="ar">كلية الهندسة، جامعة النهرين، بغداد</span></span></li>
+        <li><span><b><span class="en">Baghdad College High School for Distinguished Students</span><span class="ar">ثانوية كلية بغداد للمتميزين</span></b><br><span class="en">Baghdad</span><span class="ar">بغداد</span></span></li>
+      </ul>
+      <h3><span class="en">Skills</span><span class="ar">المهارات</span></h3>
+      <ul class="rows skills">
+        <li><span><b><span class="en">Marketing</span><span class="ar">التسويق</span></b></span><span><span class="en">Content strategy, content calendars, social media management, copywriting in Arabic and English, community management, crisis communication, trend and competitor research, public speaking</span><span class="ar">استراتيجية المحتوى، جداول النشر، إدارة حسابات التواصل، كتابة المحتوى بالعربية والإنجليزية، إدارة المجتمع، التواصل في الأزمات، دراسة الاتجاهات والمنافسين، الإلقاء</span></span></li>
+        <li><span><b><span class="en">Production</span><span class="ar">الإنتاج</span></b></span><span><span class="en">Video scripting, short-form video editing, event photography, brand identity systems</span><span class="ar">كتابة سيناريو الفيديو، مونتاج الفيديو القصير، تصوير الفعاليات، تصميم الهويات البصرية</span></span></li>
+        <li><span><b><span class="en">Design and video</span><span class="ar">التصميم والفيديو</span></b></span><span><span class="en">Canva, Figma, CapCut, DaVinci Resolve</span><span class="ar"><bdi dir="ltr">Canva, Figma, CapCut, DaVinci Resolve</bdi></span></span></li>
+        <li><span><b><span class="en">AI tools</span><span class="ar">الذكاء الاصطناعي</span></b></span><span><span class="en">Claude (custom skills and workflows), ChatGPT, prompt writing</span><span class="ar"><bdi dir="ltr">Claude (custom skills, workflows), ChatGPT, prompt writing</bdi></span></span></li>
+        <li><span><b><span class="en">Office</span><span class="ar">برامج أخرى</span></b></span><span><span class="en">Meta Business Suite, Excel, Google Sheets</span><span class="ar"><bdi dir="ltr">Meta Business Suite, Excel, Google Sheets</bdi></span></span></li>
+        <li><span><b><span class="en">Gear</span><span class="ar">المعدات</span></b></span><span><span class="en">iPhone 17 Pro Max, Sony NEX-5N</span><span class="ar"><bdi dir="ltr">iPhone 17 Pro Max, Sony NEX-5N</bdi></span></span></li>
+        <li><span><b><span class="en">Languages</span><span class="ar">اللغات</span></b></span><span><span class="en">Arabic (native) and English (fluent)</span><span class="ar">العربية (اللغة الأم) والإنجليزية (بطلاقة)</span></span></li>
+      </ul>
+      <h3><span class="en">Courses and programmes</span><span class="ar">الدورات والبرامج</span></h3>
+      <ul class="rows">
+        <li><span><b><span class="en">Digital Marketing Associate</span><span class="ar"><bdi dir="ltr">Digital Marketing Associate</bdi></span></b><span class="when"><span class="en">In progress</span><span class="ar">قيد الدراسة</span></span><span class="en">Meta Blueprint</span><span class="ar"><bdi dir="ltr">Meta Blueprint</bdi></span></span></li>
+        <li><span><b><span class="en">AI Fluency and Claude 101</span><span class="ar"><bdi dir="ltr">AI Fluency</bdi> و <bdi dir="ltr">Claude 101</bdi></span></b><span class="when"><span class="en">In progress</span><span class="ar">قيد الدراسة</span></span></span></li>
+        <li><span><b><span class="en">Young Change Makers (YCM)</span><span class="ar"><bdi dir="ltr">Young Change Makers (YCM)</bdi></span></b><span class="when"><span class="en">Graduate</span><span class="ar">مكتمل</span></span></span></li>
+        <li><span><b><span class="en">Digital Experiment Program (DEP)</span><span class="ar"><bdi dir="ltr">Digital Experiment Program (DEP)</bdi></span></b><span class="when"><span class="en">Graduate</span><span class="ar">مكتمل</span></span></span></li>
+      </ul>
+      <h3><span class="en">Volunteering and activities</span><span class="ar">التطوع والنشاطات</span></h3>
+      <details class="fold"><summary><span class="en">See all 11</span><span class="ar">عرض الكل (11)</span></summary>
+      <ul class="rows two">
+        <li><span><b><span class="en">Social Media Proofreader and Editor</span><span class="ar">تدقيق وتحرير محتوى التواصل الاجتماعي</span></b><br><span class="en">Baghdad Peace Marathon and Festival</span><span class="ar">ماراثون ومهرجان بغداد للسلام</span></span></li>
+        <li><span><b><span class="en">Copywriter, Marketing Team, and Head of Presenting</span><span class="ar">كتابة المحتوى في فريق التسويق ورئاسة قسم التقديم</span></b><br><span class="en">English Talking Club, a Telegram community</span><span class="ar"><bdi dir="ltr">English Talking Club</bdi>، مجتمع على تيليجرام</span></span></li>
+        <li><span><b><span class="en">Copywriter, Researcher and Presenter</span><span class="ar">كتابة وبحث وتقديم</span></b><br><span class="en">Info Club, a Telegram community, and online arts and entertainment communities</span><span class="ar"><bdi dir="ltr">Info Club</bdi> على تيليجرام، ومجتمعات فنية وترفيهية على الإنترنت</span></span></li>
+        <li><span><b><span class="en">Podcast Presenter</span><span class="ar">تقديم بودكاست</span></b><br><span class="en">Makes Sense</span><span class="ar"><bdi dir="ltr">Makes Sense</bdi></span></span></li>
+        <li><span><b><span class="en">Public Speaker</span><span class="ar">إلقاء أمام الجمهور</span></b><span class="when">2025</span><span class="en">English Meetup, several sessions</span><span class="ar"><bdi dir="ltr">English Meetup</bdi>، عدة جلسات</span></span></li>
+        <li><span><b><span class="en">Event Photographer</span><span class="ar">تصوير الفعاليات</span></b><br><span class="en">College of Engineering, Al-Nahrain University</span><span class="ar">كلية الهندسة، جامعة النهرين</span></span></li>
+        <li><span><b><span class="en">Qualifier</span><span class="ar">متأهل</span></b><span class="when">2023</span><span class="en">Arab Reading Challenge</span><span class="ar">تحدي القراءة العربي</span></span></li>
+        <li><span><b><span class="en">Copywriter and Organiser</span><span class="ar">كتابة وتنظيم</span></b><span class="when">2022</span><span class="en">Baghdad College High School Conference</span><span class="ar">مؤتمر ثانوية كلية بغداد</span></span></li>
+        <li><span><b><span class="en">Copywriter and Editor</span><span class="ar">كتابة وتحرير</span></b><br><span class="en">School monthly magazine</span><span class="ar">مجلة المدرسة الشهرية</span></span></li>
+        <li><span><b><span class="en">Presenter and Logistics Organiser</span><span class="ar">تقديم وتنظيم لوجستي</span></b><br><span class="en">Team Magazine</span><span class="ar"><bdi dir="ltr">Team Magazine</bdi></span></span></li>
+        <li><span><b><span class="en">Volunteer</span><span class="ar">تطوع</span></b><br><span class="en">Clean-up and tree-planting campaigns, including Cleanliness Ambassadors</span><span class="ar">حملات تنظيف وتشجير، منها «سفراء النظافة»</span></span></li>
+      </ul></details>
+      <p class="fineprint en">Fayya, Jarra and Nudhar are invented brands, made as concepts. Néva is a concept made with ChatGPT. The ROUND LAB films are independent portfolio pieces, not commissioned by or connected to ROUND LAB. Product claims in the concept films are sample copy.</p>
+      <p class="fineprint ar">فَيّة وجَرّة ونضار علامات خيالية صنعتها كأفكار تجريبية، ونيفا فكرة تجريبية صنعتها مع ChatGPT. أفلام ROUND LAB أعمال مستقلة صنعتها للعرض هنا، لم تطلبها الشركة ولا علاقة لها بها. وما يُذكر عن فوائد المنتجات في الأفلام التجريبية نص للعرض فقط.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+/* ---------- FILMS ----------
+   To add a film: put name.mp4 in v/ (720x1280) and v/m/ (540x960, for phones), a still in i/p-name.webp,
+   then copy one block below. Pairs are always [English, Arabic].
+   big    the Arabic word painted behind the film; bg, fg and ink are its field, text and word colours
+   gy     lifts that word so no dot hides behind the film (full-size films)
+   cuts   one entry per version: [English, Arabic, file name]. The first one is shown.
+          Add 1 at the end when the file has no sound, so the button says Play and not Play with sound
+   twin   optional: the version that was sent back, pasted behind the main one. Tags are listed in the order of cuts
+   small  true puts the film in the row of three; tuck is how far the film slides up under the word there
+   text   paragraphs that always show; more is folded under "How it was made" */
+const FILMS = [
+  { id:"dokdo", big:"دوكدو", bg:"#A9CBDD", fg:"#142B3A", ink:"#A80E3C",
+    name:["ROUND LAB face cleanser","غسول الوجه من <span class='lt'>ROUND&nbsp;LAB</span>"],
+    kind:["Practice ads, not made for the brand. Paper collage, 12 and 18 seconds","إعلانات تدريبية، ليست بطلب من الشركة. كولاج ورقي، 12 و&nbsp;18 ثانية"],
+    cuts:[["The ad","الإعلان","dokdo-ad"],["First version","النسخة الأولى","dokdo-film"],["Short version","النسخة القصيرة","dokdo-short",1]],
+    twin:{ first:1, tags:[["The final ad","الإعلان النهائي"],["First version","النسخة الأولى"]] },
+    text:[["The ad shows the problem (skin that feels tight after washing), the cleanser, what it does, how to use it and what to do next.",
+           "The first version was beautiful, but nobody would know what to buy or why. I kept it here so you can compare the two. The 12-second short version is one I made with ChatGPT."],
+          ["يعرض الإعلان المشكلة (بشرة مشدودة بعد الغسل)، ثم الغسول وفائدته وطريقة استعماله والخطوة التالية.",
+           "كانت النسخة الأولى جميلة، لكنها لا توضّح ما المنتج ولا لماذا تشتريه. أبقيتها هنا للمقارنة. النسخة القصيرة، 12 ثانية، صنعتها مع ChatGPT."]] },
+  { id:"fayya", big:"فَيّة", gy:"-34%", bg:"#EDB24B", fg:"#16392D", ink:"#C6281C",
+    name:["Fayya sunscreen stick","واقي شمس فَيّة"],
+    kind:["Concept for an invented brand, painted animation, 17 and 18 seconds","فكرة لعلامة خيالية، رسوم متحركة، ‏17 و&nbsp;18 ثانية"],
+    cuts:[["The simple ad","الإعلان البسيط","fayya-ad"],["The street story","قصة الشارع","fayya-story"]],
+    text:[["The simple ad shows the problem, the sunscreen and the benefit straight away.",
+           "The street story takes its time: plastic chairs line up in the thin shadow of an electricity pole, the way people do in a Baghdad summer. “Fayya” comes from the Iraqi word for shade."],
+          ["الإعلان البسيط يعرض المشكلة وواقي الشمس والفائدة من البداية.",
+           "أما قصة الشارع فأبطأ: كراسٍ بلاستيكية تصطف في ظل عمود كهرباء، كما يفعل الناس في صيف بغداد. واسم فَيّة من «الفَيّ»، أي الظل."]] },
+  { id:"neva", small:true, big:"نيفا", tuck:"-.02em", bg:"#8FE0CB", fg:"#06303A", ink:"#E9503B",
+    name:["Néva hydrating serum","سيروم نيفا للترطيب"],
+    kind:["Concept films made with ChatGPT, 18 and 20 seconds","أفلام تجريبية صنعتها مع ChatGPT، ‏18 و&nbsp;20 ثانية"],
+    cuts:[["Collage ad","إعلان الكولاج","neva-ad",1],["Close-up film","فيلم اللقطات القريبة","neva-film",1]],
+    text:[["Two films for one bottle. The collage ad gives every scene a single big word, then asks for one thing: a message on Instagram."],
+          ["عبوة واحدة وفيلمان. في كل مشهد من إعلان الكولاج كلمة واحدة كبيرة، وينتهي بطلب واحد: رسالة على Instagram."]],
+    more:["The close-up film is only slow shots of the bottle, with the name at the end.","فيلم اللقطات القريبة لقطات بطيئة للعبوة فقط، والاسم في النهاية."] },
+  { id:"jarra", small:true, big:"جَرّة", tuck:"-.02em", bg:"#081F4A", fg:"#F4EBDD", ink:"#2C62AE",
+    name:["Jarra moisturiser","مرطّب جَرّة"],
+    kind:["Concept for an invented brand, 3D in Blender, 18 seconds each","فكرة لعلامة خيالية، ‏3D في Blender، ‏18 ثانية لكل نسخة"],
+    cuts:[["Showcase","عرض المنتج","jarra-showcase"],["Water and clay","ماء وطين","jarra-elements"]],
+    text:[["A clay water jar keeps water cool through a Baghdad summer. So this moisturiser is shaped like one."],
+          ["الجرّة الفخارية تبقي الماء بارداً في عز الصيف. لذلك أخذت عبوة المرطّب شكلها، مثل الجرّة في بيت الجدة."]],
+    more:["An early version used a clay head to stand in for skin. I cut it and kept the jar.","في نسخة سابقة كان هناك رأس من الطين يمثّل البشرة. حذفته وأبقيت الجرّة."] },
+  { id:"nudhar", small:true, big:"نضار", tuck:"-.02em", bg:"#6B2C08", fg:"#FBE9CF", ink:"#BC5A1B",
+    name:["Nudhar face oil","زيت نضار للوجه"],
+    kind:["Concept for an invented brand, 3D, 10 seconds","فكرة لعلامة خيالية، ‏3D، ‏10 ثوانٍ"],
+    cuts:[["Film","الفيلم","nudhar"]],
+    text:[["Eleven shots in ten seconds. No music, only close-ups and sound."],
+          ["11 لقطة في 10 ثوانٍ. بلا موسيقى، لقطات قريبة وأصوات فقط."]] }
+];
+/* ---------- CONTACT ----------
+   One line per way to reach me: label in English and Arabic, what people read, where it goes.
+   To add Instagram or LinkedIn, copy a line. */
+const CONTACT = [
+  { label:["Message me on WhatsApp, or call","راسلني على واتساب أو اتصل"], text:"+964 776 222 9293", link:"https://wa.me/9647762229293" },
+  { label:["Telegram","تيليجرام"], text:"@spacecowboyn1", link:"https://t.me/spacecowboyn1" },
+  { label:["Email","البريد الإلكتروني"], text:"hasan.mkx06@gmail.com", link:"mailto:hasan.mkx06@gmail.com" }
+];
+
+const $ = (s,r=document)=>r.querySelector(s), $$ = (s,r=document)=>[...r.querySelectorAll(s)];
+const both = (p,tag="span")=>`<${tag} class="en">${p[0]}</${tag}><${tag} class="ar">${p[1]}</${tag}>`;
+const calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
+const still = name=>`i/p-${name}.webp`;
+
+/* ---------- Building the page ---------- */
+const giant = f=>`<div class="giant" lang="ar" dir="rtl" aria-hidden="true">${f.big}</div>`;
+const player = (f,tilt)=>`
+      <div class="player" style="--r:${tilt}deg"><div class="sheet"><div class="cut">
+        <video playsinline preload="none" width="720" height="1280" tabindex="-1" aria-label="${f.name[0]}"></video>
+      </div></div>
+      <button class="play" type="button"><span class="label"><svg viewBox="0 0 18 20" aria-hidden="true"><path d="M0 0l18 10L0 20z"/></svg><span class="word"></span></span><span class="sr">${both(f.name)}</span></button>${f.twin?`<span class="tag"></span>`:""}</div>`;
+const twin = f=>f.twin?`
+      <button class="back" type="button"><div class="sheet"><div class="cut"><img alt="" loading="lazy" width="640" height="1138"></div></div><span class="tag"></span></button>`:"";
+const words = f=>`
+      <h3>${both(f.name)}</h3>
+      <p class="kind">${both(f.kind)}</p>
+      ${f.cuts.length>1?`<div class="cuts" role="group" aria-label="Versions">${f.cuts.map(c=>`<button type="button">${both(c)}</button>`).join("")}</div>`:""}
+      ${f.text[0].map(t=>`<p class="en">${t}</p>`).join("")}${f.text[1].map(t=>`<p class="ar">${t}</p>`).join("")}
+      ${f.more?`<details class="fold"><summary>${both(["How it was made","كيف صُنع"])}</summary>${both(f.more,"p")}</details>`:""}`;
+const colours = f=>`${f.gy?`--gy:${f.gy};--room:7vw;`:""}${f.tuck?`--tuck:${f.tuck};`:""}--bg:${f.bg};--fg:${f.fg};--big:${f.ink};--focus:${f.fg}`;
+
+$("#filmlist").innerHTML = FILMS.filter(f=>!f.small).map((f,i)=>`
+<section class="field films" id="${f.id}" style="${colours(f)}">
+  <div class="film${i%2?" flip":""}">
+    <div class="show">${giant(f)}<div class="stack${f.twin?" twin":""}">${player(f,i%2?1.2:-1.4)}${twin(f)}</div></div>
+    <div class="tell">${words(f)}</div>
+  </div>
+</section>`).join("");
+$("#cards").innerHTML = FILMS.filter(f=>f.small).map((f,i)=>`
+<article class="card" id="${f.id}" style="${colours(f)}"><div class="paper"></div>
+  ${giant(f)}<div class="stack">${player(f,[-1,.8,-.6][i%3])}</div>
+  <div class="tell">${words(f)}</div>
+</article>`).join("");
+$("#reach").innerHTML = CONTACT.map(c=>`<li><a href="${c.link}" rel="noopener"><small>${both(c.label)}</small><bdi dir="ltr">${c.text}</bdi></a><button type="button" class="copy" data-text="${c.text}">${both(["Copy","نسخ"])}</button></li>`).join("");
+$$(".copy").forEach(b=>b.onclick=async()=>{
+  let ok=true;
+  try{ await navigator.clipboard.writeText(b.dataset.text) }
+  catch(e){ getSelection().selectAllChildren($("bdi",b.parentElement)); try{ ok=document.execCommand("copy") }catch(e){ ok=false } }
+  b.innerHTML=both(ok?["Copied","تم النسخ"]:["Selected","تم التحديد"]); setTimeout(()=>b.innerHTML=both(["Copy","نسخ"]),1800);
+});
+$$(".top .go").forEach(a=>$(a.hash)||a.remove());   /* a section that was taken out loses its menu link */
+
+/* ---------- Films: play on tap, one at a time, and switch versions ---------- */
+const phone = matchMedia("(max-width:860px)");
+const videos = $$(".films video");
+
+/* Show version k: still, pressed button and tags. The file itself loads only on play */
+function pick(f,k){
+  const box=$("#"+f.id), v=$("video",box), name=f.cuts[k][2];
+  if(v.dataset.cut!==name){
+    v.pause(); v.removeAttribute("src"); v.load(); v.controls=false; v.dataset.cut=name;
+    if(box.dataset.near) v.poster=still(name);
+    $(".player",box).classList.remove("on");
+  }
+  $(".word",box).innerHTML=both(f.cuts[k][3]?["Play","تشغيل"]:["Play with sound","تشغيل مع الصوت"]);
+  $$(".cuts button",box).forEach((b,n)=>b.setAttribute("aria-pressed",n===k));
+  if(f.twin){
+    const other = k===f.twin.first ? 0 : f.twin.first, tag=n=>f.twin.tags[n]?both(f.twin.tags[n]):"";
+    $(".player>.tag",box).innerHTML=tag(k);
+    $(".back .tag",box).innerHTML=tag(other);
+    $(".back img",box).src=still(f.cuts[other][2]);
+    $(".back",box).onclick=()=>switchTo(f,other);
+  }
+}
+function start(f){
+  const box=$("#"+f.id), v=$("video",box);
+  if(!v.getAttribute("src")) v.src=(phone.matches?"v/m/":"v/")+v.dataset.cut+".mp4";
+  $(".player",box).classList.add("on"); v.controls=true; v.tabIndex=0;
+  v.play().catch(()=>{}); v.focus({preventScroll:true});
+}
+function switchTo(f,k){
+  pick(f,k); start(f);
+  $("#"+f.id+" .player").scrollIntoView({block:"center",inline:"center",behavior:calm?"auto":"smooth"});
+}
+FILMS.forEach(f=>{
+  const box=$("#"+f.id), v=$("video",box);
+  pick(f,0);
+  $(".play",box).onclick=()=>start(f);
+  $$(".cuts button",box).forEach((b,k)=>b.onclick=()=>switchTo(f,k));
+  v.addEventListener("play",()=>videos.forEach(o=>o!==v&&o.pause()));
+  v.addEventListener("ended",()=>{
+    const had=document.activeElement===v;
+    v.controls=false; v.tabIndex=-1; $(".player",box).classList.remove("on"); v.load();
+    if(had) $(".play",box).focus({preventScroll:true});
+  });
+});
+$$("#posters a[data-cut]").forEach(a=>a.addEventListener("click",()=>pick(FILMS.find(f=>"#"+f.id===a.hash),+a.dataset.cut)));
+
+/* Stills load when their section is about 800px away; a film stops when less than a fifth of it can be seen */
+const near = new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  near.unobserve(e.target);
+  $$("video",e.target).forEach(v=>{ v.closest("[id]").dataset.near=1; v.poster=still(v.dataset.cut); });
+}),{rootMargin:"800px 0px"});
+$$(".films").forEach(s=>near.observe(s));
+const away = new IntersectionObserver(es=>es.forEach(e=>e.intersectionRatio<.2&&e.target.pause()),{threshold:.2});
+videos.forEach(v=>away.observe(v));
+
+/* ---------- Hero: worn paint and moving posters, both after the first look ---------- */
+const wear = new Image();
+wear.onload=()=>document.documentElement.classList.add("worn");
+wear.src="i/wear.webp";
+addEventListener("load",()=>{
+  if(calm || (navigator.connection && navigator.connection.saveData)) return;
+  const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.2});
+  $$("#posters video").forEach(v=>{ v.src=v.dataset.src; io.observe(v); });
+});
+
+/* ---------- Rows that slide: buttons and arrow keys ---------- */
+$$(".strip-wrap").forEach(w=>{
+  const s=$(".strip",w), go=d=>s.scrollBy({left:d*s.clientWidth*.7*(document.documentElement.dir==="rtl"?-1:1),behavior:calm?"auto":"smooth"});
+  $(".nudge",w).innerHTML=[["Previous","M13 3l-8 7 8 7"],["Next","M7 3l8 7-8 7"]].map(b=>`<button type="button" aria-label="${b[0]}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="${b[1]}"/></svg></button>`).join("");
+  $$(".nudge button",w).forEach((b,i)=>b.onclick=()=>go(i?1:-1));
+  new ResizeObserver(()=>{ s.tabIndex = s.scrollWidth>s.clientWidth+4 ? 0 : -1; }).observe(s);
+});
+
+/* ---------- Language: #ar opens Arabic directly ---------- */
+function lang(l){ const h=document.documentElement; h.lang=l; h.dir=l==="ar"?"rtl":"ltr"; $$(".strip").forEach(s=>s.scrollLeft=0); try{localStorage.setItem("lang",l)}catch(e){} }
+let saved; try{saved=localStorage.getItem("lang")}catch(e){}
+if(location.hash==="#ar") lang("ar"); else if(location.hash==="#en") lang("en"); else if(saved==="ar") lang("ar");
+$("#lang").onclick=()=>lang(document.documentElement.lang==="ar"?"en":"ar");
+</script>
+</body>
+</html>
